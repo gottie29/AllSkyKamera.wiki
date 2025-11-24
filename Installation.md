@@ -1,5 +1,15 @@
 # Overview
 
+AllSkyKamera is designed to run on **Raspberry Pi OS Bookworm**.
+
+> Important: In the Raspberry Pi Imager the current default is **Trixie**.  
+> You must manually select **Raspberry Pi OS (Bookworm)** when flashing the SD card.
+
+**Recommended hardware:**
+
+- Raspberry Pi 4 with **at least 4 GB RAM**
+- **64 GB SD card** minimum (better: **128 GB** for long-term operation)
+
 # Installation
 To run an instance of **AllSkyKamera**, you need to perform the following actions:
 
