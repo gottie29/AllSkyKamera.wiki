@@ -8,7 +8,7 @@ Here you will find alle informations about this AllSkyKamera library.
 # API
 
 * What does the [[API]]
-* [[API-Settings]] at the Website
+* [[API-Setting]] at the Website
 * [[Examples]]
 
 # Sensor & Hardware
