@@ -3,7 +3,7 @@ Here you will find alle informations about this AllSkyKamera library.
 
 # Installation and Setup
 
-* [BME280]
+* [[BME280]]
 
 # Sensor & Hardware
 
