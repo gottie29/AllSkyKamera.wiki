@@ -1,3 +1,4 @@
+# Overview
 
 # Installation
 To run an instance of **AllSkyKamera**, you need to perform the following actions:
