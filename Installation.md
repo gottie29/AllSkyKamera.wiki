@@ -4,7 +4,7 @@ To run an instance of **AllSkyKamera**, you need to perform the following action
 
 Install git
 
-<code>sudo apt-get install git</code>
+    <code>sudo apt-get install git</code>
 
 Clone the **AllSkyKamera** git repository
 
