@@ -18,9 +18,13 @@ AllSkyKamera is designed to run on **Raspberry Pi OS Bookworm**.
 # Installation
 To run an instance of **AllSkyKamera**, you need to perform the following actions:
 
+Update your system
+
+    sudo apt update && sudo apt upgrade -y
+
 Install git
 
-    sudo apt-get install git
+    sudo apt install -y git
 
 Clone the **AllSkyKamera** git repository
 
