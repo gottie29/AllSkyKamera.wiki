@@ -22,5 +22,3 @@ Here you will find alle informations about this AllSkyKamera library.
 * [[TSL2591]]
 * [[MLX90615]]
 * [[DHT11]] / [[DHT22]]
-
-# Uninstall
