@@ -3,8 +3,12 @@ Here you will find alle informations about this AllSkyKamera library.
 
 # Installation and Setup
 
-* [[BME280]]
-
 # Sensor & Hardware
+
+* [[BME280]]
+* [[DS18B20]]
+* [[TSL2591]]
+* [[MLX90615]]
+* [[DHT11]] / [[DHT22]]
 
 # Uninstall
