@@ -3,6 +3,9 @@ Here you will find alle informations about this AllSkyKamera library.
 
 # Installation & Setup
 
+* [[Installation]]
+* [[Setup]]
+
 # Scripts & Functions
 
 # API
