@@ -5,6 +5,12 @@ Here you will find alle informations about this AllSkyKamera library.
 
 # Scripts & Functions
 
+# API
+
+* What does the [[API]]
+* [[API-Settings]] at the Website
+* [[Examples]]
+
 # Sensor & Hardware
 
 * [[BME280]]
