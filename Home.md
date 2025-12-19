@@ -13,7 +13,11 @@ Here you will find alle informations about this AllSkyKamera library.
 
 * [[run_image_upload]]
 
+## Scripts
 
+## Test scripts (directory ~/AllSkyKamera/tests
+
+* [[mlx90614_cloudwatcher_learn.py]]
 
 # API
 
