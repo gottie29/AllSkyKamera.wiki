@@ -5,6 +5,7 @@ Here you will find alle informations about this AllSkyKamera library.
 
 * [[Installation]]
 * [[Setup]]
+* [[Configuration]]
 * [[Uninstall]]
 
 # Scripts & Functions
